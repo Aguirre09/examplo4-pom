@@ -1,0 +1,14 @@
+[
+  {
+    "firstName": "Andrés",
+    "lastName": "QA",
+    "email": "andres@bello.com",
+    "filePath": "datos/foto_perfil.png"
+  },
+  {
+    "firstName": "Camilo",
+    "lastName": "Senior",
+    "email": "camilo@medellin.com",
+    "filePath": "datos/foto_perfil.png"
+  }
+]
